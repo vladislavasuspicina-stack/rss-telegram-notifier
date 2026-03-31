@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>RRS Test Feed</title>
+    <link>https://example.com</link>
+    <description>Local test feed for the RRS project</description>
+    <item>
+      <title>Первая тестовая новость</title>
+      <link>https://example.com/posts/1</link>
+      <pubDate>Mon, 31 Mar 2025 10:00:00 GMT</pubDate>
+      <description>Это первая тестовая запись RSS-ленты.</description>
+    </item>
+    <item>
+      <title>Вторая тестовая новость</title>
+      <link>https://example.com/posts/2</link>
+      <pubDate>Mon, 31 Mar 2025 11:00:00 GMT</pubDate>
+      <description>Это вторая тестовая запись RSS-ленты.</description>
+    </item>
+    <item>
+      <title>Третья тестовая новость</title>
+      <link>https://example.com/posts/3</link>
+      <pubDate>Mon, 31 Mar 2025 12:00:00 GMT</pubDate>
+      <description>Это новая запись для проверки, что приложение увидит только один новый пост.</description>
+    </item>
+    <item>
+      <title>Четвертая тестовая новость</title>
+      <link>https://example.com/posts/4</link>
+      <pubDate>Mon, 31 Mar 2025 13:00:00 GMT</pubDate>
+      <description>Это запись для реальной проверки отправки в Telegram.</description>
+    </item>
+  </channel>
+</rss>
